@@ -1,0 +1,5 @@
+Algorithm,Memory Utilization (%),External Fragmentation (%),Allocation Success Rate (%),Average Search Operations
+First Fit,63.86,61.64,88.29,3.19
+Best Fit,69.81,57.52,89.68,5.67
+Worst Fit,49.58,72.44,79.41,5.67
+FAAF,69.81,57.52,89.68,5.67

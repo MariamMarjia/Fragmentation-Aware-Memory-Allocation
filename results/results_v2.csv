@@ -1,0 +1,31 @@
+Workload,Algorithm,Allocated Memory,Successful Allocations,Failed Allocations,External Fragmentation (%),Memory Utilization (%),Search Operations,Total Free Memory,Largest Free Block,Allocation Success Rate (%),Average Search Operations,Best Fit Decisions,First Fit Decisions
+Small Requests,First Fit,390,5,0,54.95,26.0,11,1110,500,100.0,2.2,0,0
+Small Requests,Best Fit,390,5,0,54.95,26.0,25,1110,500,100.0,5.0,0,0
+Small Requests,Worst Fit,390,5,0,72.97,26.0,25,1110,300,100.0,5.0,0,0
+Small Requests,FAAF,390,5,0,54.95,26.0,25,1110,500,100.0,5.0,0,0
+Small Requests,FAAF-v2,390,5,0,54.95,26.0,25,1110,500,100.0,5.0,5,0
+Large Requests,First Fit,2000,5,0,50.0,71.43,14,800,400,100.0,2.8,0,0
+Large Requests,Best Fit,2000,5,0,25.0,71.43,25,800,600,100.0,5.0,0,0
+Large Requests,Worst Fit,1350,4,1,75.86,48.21,25,1450,350,80.0,5.0,0,0
+Large Requests,FAAF,2000,5,0,25.0,71.43,25,800,600,100.0,5.0,0,0
+Large Requests,FAAF-v2,2000,5,0,25.0,71.43,23,800,600,100.0,4.6,4,1
+Mixed Requests,First Fit,1016,5,1,56.14,59.76,18,684,300,83.33,3.0,0,0
+Mixed Requests,Best Fit,1262,5,1,60.27,74.24,30,438,174,83.33,5.0,0,0
+Mixed Requests,Worst Fit,1016,5,1,70.03,59.76,30,684,205,83.33,5.0,0,0
+Mixed Requests,FAAF,1262,5,1,60.27,74.24,30,438,174,83.33,5.0,0,0
+Mixed Requests,FAAF-v2,1262,5,1,60.27,74.24,28,438,174,83.33,4.67,4,2
+Fragmentation Heavy,First Fit,1345,6,0,61.73,76.86,21,405,155,100.0,3.5,0,0
+Fragmentation Heavy,Best Fit,1345,6,0,56.79,76.86,36,405,175,100.0,6.0,0,0
+Fragmentation Heavy,Worst Fit,660,4,2,77.06,37.71,36,1090,250,66.67,6.0,0,0
+Fragmentation Heavy,FAAF,1345,6,0,56.79,76.86,36,405,175,100.0,6.0,0,0
+Fragmentation Heavy,FAAF-v2,1345,6,0,56.79,76.86,36,405,175,100.0,6.0,5,1
+Memory Pressure,First Fit,1380,5,2,75.0,92.0,25,120,30,71.43,3.57,0,0
+Memory Pressure,Best Fit,1380,5,2,75.0,92.0,35,120,30,71.43,5.0,0,0
+Memory Pressure,Worst Fit,1030,5,2,57.45,68.67,35,470,200,71.43,5.0,0,0
+Memory Pressure,FAAF,1380,5,2,75.0,92.0,35,120,30,71.43,5.0,0,0
+Memory Pressure,FAAF-v2,1380,5,2,75.0,92.0,35,120,30,71.43,5.0,6,1
+Random Requests,First Fit,1390,9,3,72.0,57.13,49,1043,292,75.0,4.08,0,0
+Random Requests,Best Fit,1905,10,2,73.11,78.3,96,528,142,83.33,8.0,0,0
+Random Requests,Worst Fit,1390,9,3,81.3,57.13,96,1043,195,75.0,8.0,0,0
+Random Requests,FAAF,1905,10,2,73.11,78.3,96,528,142,83.33,8.0,0,0
+Random Requests,FAAF-v2,1905,10,2,73.11,78.3,96,528,142,83.33,8.0,12,0
